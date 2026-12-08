@@ -1,2 +1,3 @@
 # skills-two
-Throwaway test content for skills-in-repositories testing
+
+A second repository, added to the installation as a test.
