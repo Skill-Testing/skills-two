@@ -1,6 +1,6 @@
 ---
 name: summaries
-description: Summarises a ticket in three lines
+description: Summarises a support ticket in three lines, for the engineer who takes it
 ---
 
 Use the reference file.
